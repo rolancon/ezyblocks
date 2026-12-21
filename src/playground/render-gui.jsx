@@ -27,7 +27,7 @@ const ABOUT_TXT = {
         body: 'Editor programmationis per modulos, ab <strong>EzyCode</strong> (<a href="https://ezycode.tech" target="_blank" rel="noopener" style="color:#2563EB;">ezycode.tech</a>) oblatus, cum lingua Latina plena et Cheezy gepardo.',
         license: 'EzyCode Blocks (EzyBlocks Tiro) in Scratch GUI (AGPL-3.0) fundatur. Est inceptum sui iuris ab EzyCode factum nec cum Scratch Foundation aut MIT coniunctum.',
         source: 'Codex fontis (AGPL-3.0): <a href="https://github.com/rolancon/ezyblocks" target="_blank" rel="noopener noreferrer" style="color:#2563EB;font-weight:700;">github.com/rolancon/ezyblocks</a>',
-        ok: 'Claude'
+        ok: 'Bene'
     }
 };
 const aboutTxt = () => (isLa() ? ABOUT_TXT.la : ABOUT_TXT.en);
