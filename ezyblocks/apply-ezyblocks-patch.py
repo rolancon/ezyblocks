@@ -8,11 +8,11 @@ import re
 import shutil
 from pathlib import Path
 
-ROOT = Path("/workspace/ezyblocks/beginner-src")
-L10N_LA = Path("/workspace/ezyblocks/l10n/la")
-ASSETS = Path("/workspace/ezyblocks/assets")
-WORDMARK = Path("/workspace/gk40/wordmark-wit.svg")
-FAVICON = Path("/workspace/gk38/favicon/fav-h.svg")
+ROOT = Path(__file__).resolve().parent.parent
+L10N_LA = Path(__file__).resolve().parent / "l10n" / "la"
+ASSETS = Path(__file__).resolve().parent / "assets"
+WORDMARK = Path(__file__).resolve().parent / "assets" / "wordmark-wit.svg"
+FAVICON = Path(__file__).resolve().parent / "assets" / "fav-h.svg"
 
 MODE_LABELS = {
     "en": "EzyBlocks Beginner",
