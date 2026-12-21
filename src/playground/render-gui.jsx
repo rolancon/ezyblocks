@@ -18,6 +18,7 @@ const ABOUT_TXT = {
         title: 'EzyCode Blocks — EzyCode',
         body: 'Independent static block-programming editor hosted by <strong>EzyCode</strong> (<a href="https://ezycode.tech" target="_blank" rel="noopener" style="color:#2563EB;">ezycode.tech</a>), featuring full Classical Latin (<em>Latina</em>) support and Cheezy the Cheetah.',
         license: 'Based on Scratch GUI (AGPL-3.0). EzyCode Blocks is an independent project by EzyCode and is not affiliated with Scratch or MIT.',
+        source: 'Source code (AGPL-3.0): <a href="https://github.com/rolancon/ezyblocks" target="_blank" rel="noopener noreferrer" style="color:#2563EB;font-weight:700;">github.com/rolancon/ezyblocks</a>',
         ok: 'OK'
     },
     la: {
@@ -25,6 +26,7 @@ const ABOUT_TXT = {
         title: 'De EzyCode Blocks',
         body: 'Editor programmationis per modulos, ab <strong>EzyCode</strong> (<a href="https://ezycode.tech" target="_blank" rel="noopener" style="color:#2563EB;">ezycode.tech</a>) oblatus, cum lingua Latina plena et Cheezy gepardo.',
         license: 'EzyCode Blocks (EzyBlocks Tiro) in Scratch GUI (AGPL-3.0) fundatur. Est inceptum sui iuris ab EzyCode factum nec cum Scratch Foundation aut MIT coniunctum.',
+        source: 'Codex fontis (AGPL-3.0): <a href="https://github.com/rolancon/ezyblocks" target="_blank" rel="noopener noreferrer" style="color:#2563EB;font-weight:700;">github.com/rolancon/ezyblocks</a>',
         ok: 'Claude'
     }
 };
@@ -45,6 +47,7 @@ const showAboutModal = () => {
         '</div>',
         '<p style="margin:0 0 10px;font-size:0.93rem;">' + T.body + '</p>',
         '<p style="margin:0 0 14px;font-size:0.84rem;color:#475569;">' + T.license + '</p>',
+        '<p class="ezy-source-link" style="margin:0 0 14px;font-size:0.88rem;color:#0f172a;">' + T.source + '</p>',
         '<div style="text-align:right;"><button id="ezyblocks-about-ok" style="border:none;background:#FFC93C;color:#1F2A44;border-radius:8px;padding:7px 16px;cursor:pointer;font-weight:800;">' + T.ok + '</button></div>',
         '</div>'
     ].join('');

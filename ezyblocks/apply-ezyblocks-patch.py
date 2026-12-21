@@ -8,11 +8,11 @@ import re
 import shutil
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-L10N_LA = Path(__file__).resolve().parent / "l10n" / "la"
-ASSETS = Path(__file__).resolve().parent / "assets"
-WORDMARK = Path(__file__).resolve().parent / "assets" / "wordmark-wit.svg"
-FAVICON = Path(__file__).resolve().parent / "assets" / "fav-h.svg"
+ROOT = Path("/workspace/ezyblocks/beginner-src")
+L10N_LA = Path("/workspace/ezyblocks/l10n/la")
+ASSETS = Path("/workspace/ezyblocks/assets")
+WORDMARK = Path("/workspace/gk40/wordmark-wit.svg")
+FAVICON = Path("/workspace/gk38/favicon/fav-h.svg")
 
 MODE_LABELS = {
     "en": "EzyBlocks Beginner",
@@ -520,6 +520,7 @@ const ABOUT_TXT = {
         title: 'EzyCode Blocks — EzyCode',
         body: 'Independent static block-programming editor hosted by <strong>EzyCode</strong> (<a href="https://ezycode.tech" target="_blank" rel="noopener" style="color:#2563EB;">ezycode.tech</a>), featuring full Classical Latin (<em>Latina</em>) support and Cheezy the Cheetah.',
         license: 'Based on Scratch GUI (AGPL-3.0). EzyCode Blocks is an independent project by EzyCode and is not affiliated with Scratch or MIT.',
+        source: 'Source code (AGPL-3.0): <a href="https://github.com/rolancon/ezyblocks" target="_blank" rel="noopener noreferrer" style="color:#2563EB;font-weight:700;">github.com/rolancon/ezyblocks</a>',
         ok: 'OK'
     },
     la: {
@@ -527,6 +528,7 @@ const ABOUT_TXT = {
         title: 'De EzyCode Blocks',
         body: 'Editor programmationis per modulos, ab <strong>EzyCode</strong> (<a href="https://ezycode.tech" target="_blank" rel="noopener" style="color:#2563EB;">ezycode.tech</a>) oblatus, cum lingua Latina plena et Cheezy gepardo.',
         license: 'EzyCode Blocks (EzyBlocks Tiro) in Scratch GUI (AGPL-3.0) fundatur. Est inceptum sui iuris ab EzyCode factum nec cum Scratch Foundation aut MIT coniunctum.',
+        source: 'Codex fontis (AGPL-3.0): <a href="https://github.com/rolancon/ezyblocks" target="_blank" rel="noopener noreferrer" style="color:#2563EB;font-weight:700;">github.com/rolancon/ezyblocks</a>',
         ok: 'Claude'
     }
 };
@@ -537,8 +539,9 @@ const showAboutModal = () => {
 rg = rg.replace("'<strong style=\"font-size:1.15rem;\">EzyCode Blocks — EzyCode</strong>',", "'<strong style=\"font-size:1.15rem;\">' + T.title + '</strong>',")
 rg = re.sub(r"'<p style=\"margin:0 0 10px;font-size:0.93rem;\">Independent.*?</p>',", lambda m: "'<p style=\"margin:0 0 10px;font-size:0.93rem;\">' + T.body + '</p>',", rg, flags=re.S)
 rg = rg.replace("color:#475569;\">Based on Scratch GUI (AGPL-3.0). EzyCode Blocks is an independent project by EzyCode and is not affiliated with Scratch or MIT.</p>',", "color:#475569;\">' + T.license + '</p>',")
+rg = rg.replace("color:#475569;\">' + T.license + '</p>',\n", "color:#475569;\">' + T.license + '</p>',\n        '<p class=\"ezy-source-link\" style=\"margin:0 0 14px;font-size:0.88rem;color:#0f172a;\">' + T.source + '</p>',\n", 1)
 rg = rg.replace("font-weight:800;\">OK</button>", "font-weight:800;\">' + T.ok + '</button>")
 rg = rg.replace("        title: 'About EzyCode Blocks & License',", "        get title () { return aboutTxt().menu; },")
-assert "T.license" in rg and "T.ok" in rg and "aboutTxt().menu" in rg and "T.body" in rg, "about patch failed"
+assert "T.license" in rg and "T.ok" in rg and "aboutTxt().menu" in rg and "T.body" in rg and "T.source" in rg, "about patch failed"
 rgp.write_text(rg)
 print("[9/9] Latin polish: Modus colorum + Latin About menu/modal")
