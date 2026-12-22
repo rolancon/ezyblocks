@@ -37,5 +37,6 @@ const rememberLang = locale => {
 export {
     getSavedLang,
     reflectLangInUrl,
-    rememberLang
+    rememberLang,
+    saveLang
 };
