@@ -4,8 +4,10 @@ import projectData from './project-data';
 import popWav from '!arraybuffer-loader!./83a9787d4cb6f3b7632b4ddfebf74367.wav?';
 import meowWav from '!arraybuffer-loader!./83c36d806dc92327b9e7049a565c6bff.wav?';
 import backdrop from '!raw-loader!./cd21514d0531fdffb22204e0ec5ed84a.svg?';
-import costume1 from '!raw-loader!./142749220a65a5504028206ba62c5ede.svg?';
-import costume2 from '!raw-loader!./00e6ec6396cb8a31f981fd6060c9e4e7.svg?';
+import costume1 from '!raw-loader!./7badaa0fc450c563eaff7f17f736dbdf.svg?';
+import costume2 from '!raw-loader!./8e0cef1b108107e345d15018711ae67f.svg?';
+import flying1 from '!raw-loader!./4b1bd27ec83b0d153b5334df2386a6bd.svg?';
+import flying2 from '!raw-loader!./33943b60f3eb0a0cd1d4cf47b98c8f04.svg?';
 /* eslint-enable import/no-unresolved */
 
 const defaultProject = translator => {
@@ -39,15 +41,25 @@ const defaultProject = translator => {
         dataFormat: 'SVG',
         data: encoder.encode(backdrop)
     }, {
-        id: '142749220a65a5504028206ba62c5ede',
+        id: '7badaa0fc450c563eaff7f17f736dbdf',
         assetType: 'ImageVector',
         dataFormat: 'SVG',
         data: encoder.encode(costume1)
     }, {
-        id: '00e6ec6396cb8a31f981fd6060c9e4e7',
+        id: '8e0cef1b108107e345d15018711ae67f',
         assetType: 'ImageVector',
         dataFormat: 'SVG',
         data: encoder.encode(costume2)
+    }, {
+        id: '4b1bd27ec83b0d153b5334df2386a6bd',
+        assetType: 'ImageVector',
+        dataFormat: 'SVG',
+        data: encoder.encode(flying1)
+    }, {
+        id: '33943b60f3eb0a0cd1d4cf47b98c8f04',
+        assetType: 'ImageVector',
+        dataFormat: 'SVG',
+        data: encoder.encode(flying2)
     }];
 };
 

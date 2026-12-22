@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" width="120" height="90">
+  <!-- Cheezy the Flying Cheetah - Costume 2 (Boosting Up) - Original EzyCode vector art -->
+  <!-- Dynamic speed lines -->
+  <line x1="8" y1="26" x2="26" y2="26" stroke="#93C5FD" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="3" y1="40" x2="20" y2="40" stroke="#93C5FD" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="12" y1="54" x2="27" y2="54" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Billowing superhero cape (higher wave) -->
+  <path d="M63 38 C46 25, 25 19, 10 28 C18 36, 15 44, 8 51 C24 51, 44 50, 62 47 Z" fill="#E53935" stroke="#1F2430" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M55 40 C41 33, 27 31, 17 36" fill="none" stroke="#B71C1C" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Tail waving upward -->
+  <path d="M38 54 C24 52, 16 44, 11 49 C7 53, 12 58, 17 55 C23 52, 29 51, 39 50" fill="none" stroke="#1F2430" stroke-width="9.5" stroke-linecap="round"/>
+  <path d="M38 54 C24 52, 16 44, 11 49 C7 53, 12 58, 17 55 C23 52, 29 51, 39 50" fill="none" stroke="#F5B427" stroke-width="5.8" stroke-linecap="round"/>
+  <circle cx="11" cy="50" r="3" fill="#1F2430"/>
+  <circle cx="19" cy="51" r="1.9" fill="#1F2430"/>
+  <circle cx="28" cy="51" r="1.9" fill="#1F2430"/>
+
+  <!-- Back legs (kicking slightly higher) -->
+  <path d="M40 57 L18 63" stroke="#1F2430" stroke-width="10.5" stroke-linecap="round"/>
+  <path d="M40 57 L18 63" stroke="#E6A119" stroke-width="6.5" stroke-linecap="round"/>
+  <ellipse cx="16" cy="63.5" rx="5.2" ry="3.8" transform="rotate(-15 16 63.5)" fill="#FFF3C4" stroke="#1F2430" stroke-width="2"/>
+
+  <path d="M45 62 L24 72" stroke="#1F2430" stroke-width="10.5" stroke-linecap="round"/>
+  <path d="M45 62 L24 72" stroke="#F7BC33" stroke-width="6.5" stroke-linecap="round"/>
+  <ellipse cx="22" cy="73" rx="5.2" ry="3.8" transform="rotate(-22 22 73)" fill="#FFF3C4" stroke="#1F2430" stroke-width="2"/>
+
+  <!-- Back arm -->
+  <path d="M68 54 C77 60, 84 59, 90 54" fill="none" stroke="#1F2430" stroke-width="10" stroke-linecap="round"/>
+  <path d="M68 54 C77 60, 84 59, 90 54" fill="none" stroke="#E6A119" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="91" cy="53" r="4" fill="#FFF3C4" stroke="#1F2430" stroke-width="2"/>
+
+  <!-- Horizontal soaring body -->
+  <ellipse cx="55" cy="52" rx="21" ry="13.5" transform="rotate(-15 55 52)" fill="#FFC93C" stroke="#1F2430" stroke-width="2.2"/>
+  <ellipse cx="57" cy="55" rx="13" ry="7.5" transform="rotate(-15 57 55)" fill="#FFF3C4"/>
+
+  <!-- Body cheetah spots -->
+  <circle cx="43" cy="48" r="2.1" fill="#1F2430"/>
+  <circle cx="50" cy="44" r="1.9" fill="#1F2430"/>
+  <circle cx="47" cy="53" r="1.6" fill="#1F2430"/>
+  <circle cx="58" cy="43" r="1.8" fill="#1F2430"/>
+
+  <!-- Cape collar strap -->
+  <path d="M64 39 C67 44, 68 49, 65 54" fill="none" stroke="#E53935" stroke-width="5" stroke-linecap="round"/>
+  <path d="M64 39 C67 44, 68 49, 65 54" fill="none" stroke="#1F2430" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Superhero front arm stretched forward & slightly higher -->
+  <path d="M70 47 L109 34" stroke="#1F2430" stroke-width="10.5" stroke-linecap="round"/>
+  <path d="M70 47 L109 34" stroke="#FFC93C" stroke-width="6.5" stroke-linecap="round"/>
+  <circle cx="111" cy="33.5" r="4.4" fill="#FFF3C4" stroke="#1F2430" stroke-width="2"/>
+
+  <!-- Ears -->
+  <circle cx="67" cy="19" r="7.5" fill="#FFC93C" stroke="#1F2430" stroke-width="2.2"/>
+  <circle cx="67" cy="19" r="4" fill="#1F2430"/>
+  <circle cx="68" cy="20" r="2.3" fill="#FFD6E0"/>
+
+  <circle cx="93" cy="17" r="7.5" fill="#FFC93C" stroke="#1F2430" stroke-width="2.2"/>
+  <circle cx="93" cy="17" r="4" fill="#1F2430"/>
+  <circle cx="92" cy="18" r="2.3" fill="#FFD6E0"/>
+
+  <!-- Head -->
+  <ellipse cx="81" cy="31" rx="19.5" ry="17" fill="#FFC93C" stroke="#1F2430" stroke-width="2.2"/>
+
+  <!-- Forehead & cheek spots -->
+  <circle cx="80" cy="18" r="1.8" fill="#1F2430"/>
+  <circle cx="74" cy="20" r="1.5" fill="#1F2430"/>
+  <circle cx="86" cy="19" r="1.5" fill="#1F2430"/>
+  <circle cx="65" cy="31" r="1.6" fill="#1F2430"/>
+  <circle cx="67" cy="37" r="1.4" fill="#1F2430"/>
+
+  <!-- Cream muzzle -->
+  <ellipse cx="84.5" cy="38" rx="10" ry="7" fill="#FFF3C4"/>
+
+  <!-- Eyes -->
+  <ellipse cx="76" cy="29.5" rx="3.8" ry="4.4" fill="#1F2430"/>
+  <circle cx="77.2" cy="28.2" r="1.4" fill="#FFFFFF"/>
+  <circle cx="75" cy="31" r="0.7" fill="#FFFFFF"/>
+
+  <ellipse cx="91" cy="29" rx="3.8" ry="4.4" fill="#1F2430"/>
+  <circle cx="92.2" cy="27.7" r="1.4" fill="#FFFFFF"/>
+  <circle cx="90" cy="30.5" r="0.7" fill="#FFFFFF"/>
+
+  <!-- Signature Cheetah Tear Stripes -->
+  <path d="M77.8 33.2 Q77.4 37.2 76.2 40.8" fill="none" stroke="#1F2430" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M89.2 32.8 Q89.8 36.8 91 40.3" fill="none" stroke="#1F2430" stroke-width="2.1" stroke-linecap="round"/>
+
+  <!-- Nose & excited open smile -->
+  <path d="M81.5 35.2 Q84.8 33.7 88 35.2 Q84.8 38.8 81.5 35.2 Z" fill="#1F2430"/>
+  <path d="M80 40.2 Q84.8 46.2 89.5 40.0 Q84.8 41.2 80 40.2 Z" fill="#D94848" stroke="#1F2430" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

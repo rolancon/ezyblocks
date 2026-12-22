@@ -74,19 +74,19 @@ const projectData = translateFunction => {
                 currentCostume: 0,
                 costumes: [
                     {
-                        assetId: '142749220a65a5504028206ba62c5ede',
+                        assetId: '7badaa0fc450c563eaff7f17f736dbdf',
                         name: 'Cheezy 1',
                         bitmapResolution: 1,
-                        md5ext: '142749220a65a5504028206ba62c5ede.svg',
+                        md5ext: '7badaa0fc450c563eaff7f17f736dbdf.svg',
                         dataFormat: 'svg',
                         rotationCenterX: 48,
                         rotationCenterY: 50
                     },
                     {
-                        assetId: '00e6ec6396cb8a31f981fd6060c9e4e7',
+                        assetId: '8e0cef1b108107e345d15018711ae67f',
                         name: 'Cheezy 2',
                         bitmapResolution: 1,
-                        md5ext: '00e6ec6396cb8a31f981fd6060c9e4e7.svg',
+                        md5ext: '8e0cef1b108107e345d15018711ae67f.svg',
                         dataFormat: 'svg',
                         rotationCenterX: 48,
                         rotationCenterY: 50

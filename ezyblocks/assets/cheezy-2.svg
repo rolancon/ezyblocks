@@ -1,83 +1,80 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 100" width="96" height="100">
-  <!-- Cheezy the Cheetah - Costume 2 (Stepping & Waving) - Original EzyCode vector art -->
-  <!-- Tail -->
-  <path d="M27 69 C11 66, 7 49, 15 39 C19 34, 24 37, 21 43 C17 50, 19 60, 30 62" fill="none" stroke="#1F2430" stroke-width="10.5" stroke-linecap="round"/>
-  <path d="M27 69 C11 66, 7 49, 15 39 C19 34, 24 37, 21 43 C17 50, 19 60, 30 62" fill="none" stroke="#F5B427" stroke-width="6.5" stroke-linecap="round"/>
-  <circle cx="16" cy="39" r="3.4" fill="#1F2430"/>
-  <circle cx="13" cy="48" r="2.1" fill="#1F2430"/>
-  <circle cx="16" cy="58" r="2.1" fill="#1F2430"/>
-  <circle cx="23" cy="65" r="1.9" fill="#1F2430"/>
+  <!-- Cheezy the Cheetah - Costume 2 (Walking Right, Stride B) - Original EzyCode vector art -->
+  <!-- Tail bouncing slightly higher -->
+  <path d="M34 66 C18 63, 12 49, 18 38 C22 32, 27 35, 24 41 C20 49, 23 58, 36 60" fill="none" stroke="#1F2430" stroke-width="10" stroke-linecap="round"/>
+  <path d="M34 66 C18 63, 12 49, 18 38 C22 32, 27 35, 24 41 C20 49, 23 58, 36 60" fill="none" stroke="#F5B427" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="19" cy="38" r="3.1" fill="#1F2430"/>
+  <circle cx="16.5" cy="47" r="2" fill="#1F2430"/>
+  <circle cx="20" cy="56" r="2" fill="#1F2430"/>
+  <circle cx="27" cy="61" r="1.8" fill="#1F2430"/>
 
-  <!-- Legs (stepping) -->
-  <g transform="rotate(14 38 76)">
-    <rect x="33" y="72" width="11" height="18" rx="5.5" fill="#E6A119" stroke="#1F2430" stroke-width="2.2"/>
-    <ellipse cx="38.5" cy="90" rx="7" ry="4.2" fill="#FFF3C4" stroke="#1F2430" stroke-width="2.2"/>
-  </g>
-  <g transform="rotate(-16 58 76)">
-    <rect x="53" y="71" width="11" height="18" rx="5.5" fill="#F7BC33" stroke="#1F2430" stroke-width="2.2"/>
-    <ellipse cx="59.5" cy="89" rx="7" ry="4.2" fill="#FFF3C4" stroke="#1F2430" stroke-width="2.2"/>
-  </g>
+  <!-- Far arm (swinging back) -->
+  <path d="M56 56 C52 63, 47 68, 42 71" fill="none" stroke="#1F2430" stroke-width="10" stroke-linecap="round"/>
+  <path d="M56 56 C52 63, 47 68, 42 71" fill="none" stroke="#E6A119" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="41" cy="71.5" r="4" fill="#FFF3C4" stroke="#1F2430" stroke-width="2"/>
 
-  <!-- Body -->
-  <ellipse cx="48" cy="65" rx="20" ry="17" fill="#FFC93C" stroke="#1F2430" stroke-width="2.2"/>
-  <ellipse cx="49" cy="67" rx="11.5" ry="11.5" fill="#FFF3C4"/>
+  <!-- Far leg (stepping forward to the right) -->
+  <path d="M50 70 L64 87" stroke="#1F2430" stroke-width="11" stroke-linecap="round"/>
+  <path d="M50 70 L64 87" stroke="#E6A119" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="67" cy="88.5" rx="7" ry="4.1" fill="#FFF3C4" stroke="#1F2430" stroke-width="2.1"/>
 
-  <!-- Spots on body -->
-  <circle cx="33" cy="60" r="2.2" fill="#1F2430"/>
-  <circle cx="36" cy="68" r="1.9" fill="#1F2430"/>
-  <circle cx="32" cy="71" r="1.5" fill="#1F2430"/>
-  <circle cx="63" cy="59" r="2.2" fill="#1F2430"/>
-  <circle cx="61" cy="68" r="1.9" fill="#1F2430"/>
-  <circle cx="65" cy="65" r="1.5" fill="#1F2430"/>
+  <!-- Torso (lifted 2px for bouncy walk cycle) -->
+  <ellipse cx="48" cy="62" rx="18" ry="16" transform="rotate(6 48 62)" fill="#FFC93C" stroke="#1F2430" stroke-width="2.2"/>
+  <ellipse cx="55" cy="64" rx="9.5" ry="11.5" transform="rotate(6 55 64)" fill="#FFF3C4"/>
 
-  <!-- Left arm down -->
-  <path d="M33 56 C24 61, 24 70, 30 72" fill="none" stroke="#1F2430" stroke-width="11" stroke-linecap="round"/>
-  <path d="M33 56 C24 61, 24 70, 30 72" fill="none" stroke="#FFC93C" stroke-width="7" stroke-linecap="round"/>
-  <circle cx="30" cy="72" r="4.3" fill="#FFF3C4" stroke="#1F2430" stroke-width="2"/>
+  <!-- Cheetah spots on back/side -->
+  <circle cx="36" cy="56" r="2.2" fill="#1F2430"/>
+  <circle cx="41" cy="63" r="1.9" fill="#1F2430"/>
+  <circle cx="35" cy="66" r="1.6" fill="#1F2430"/>
+  <circle cx="44" cy="54" r="1.7" fill="#1F2430"/>
 
-  <!-- Right arm waving cheerfully -->
-  <path d="M63 56 C74 52, 81 44, 80 35" fill="none" stroke="#1F2430" stroke-width="11" stroke-linecap="round"/>
-  <path d="M63 56 C74 52, 81 44, 80 35" fill="none" stroke="#FFC93C" stroke-width="7" stroke-linecap="round"/>
-  <circle cx="80" cy="34" r="4.5" fill="#FFF3C4" stroke="#1F2430" stroke-width="2"/>
+  <!-- Near leg (bent & lifting mid-stride behind) -->
+  <path d="M44 71 Q38 80, 32 84" fill="none" stroke="#1F2430" stroke-width="11" stroke-linecap="round"/>
+  <path d="M44 71 Q38 80, 32 84" fill="none" stroke="#FFC93C" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="30" cy="86" rx="6.8" ry="4" transform="rotate(-22 30 86)" fill="#FFF3C4" stroke="#1F2430" stroke-width="2.1"/>
 
-  <!-- Ears -->
-  <circle cx="31" cy="20" r="8.5" fill="#FFC93C" stroke="#1F2430" stroke-width="2.2"/>
-  <circle cx="31" cy="20" r="4.5" fill="#1F2430"/>
-  <circle cx="32" cy="21" r="2.6" fill="#FFD6E0"/>
+  <!-- Near arm (swinging forward to the right) -->
+  <path d="M47 57 C57 60, 67 57, 74 51" fill="none" stroke="#1F2430" stroke-width="10" stroke-linecap="round"/>
+  <path d="M47 57 C57 60, 67 57, 74 51" fill="none" stroke="#FFC93C" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="75.5" cy="50" r="4.1" fill="#FFF3C4" stroke="#1F2430" stroke-width="2"/>
 
-  <circle cx="65" cy="20" r="8.5" fill="#FFC93C" stroke="#1F2430" stroke-width="2.2"/>
-  <circle cx="65" cy="20" r="4.5" fill="#1F2430"/>
-  <circle cx="64" cy="21" r="2.6" fill="#FFD6E0"/>
+  <!-- Far ear -->
+  <circle cx="68" cy="17" r="7.5" fill="#FFC93C" stroke="#1F2430" stroke-width="2.2"/>
+  <circle cx="68" cy="17" r="4" fill="#1F2430"/>
+  <circle cx="67.5" cy="18" r="2.3" fill="#FFD6E0"/>
 
-  <!-- Head -->
-  <ellipse cx="48" cy="35" rx="22" ry="19" fill="#FFC93C" stroke="#1F2430" stroke-width="2.2"/>
+  <!-- Near ear -->
+  <circle cx="39" cy="18" r="8.2" fill="#FFC93C" stroke="#1F2430" stroke-width="2.2"/>
+  <circle cx="39" cy="18" r="4.4" fill="#1F2430"/>
+  <circle cx="40" cy="19" r="2.5" fill="#FFD6E0"/>
 
-  <!-- Forehead & cheek spots -->
-  <circle cx="48" cy="20" r="2" fill="#1F2430"/>
-  <circle cx="42" cy="22" r="1.7" fill="#1F2430"/>
-  <circle cx="54" cy="22" r="1.7" fill="#1F2430"/>
-  <circle cx="30" cy="35" r="1.8" fill="#1F2430"/>
-  <circle cx="32" cy="41" r="1.5" fill="#1F2430"/>
-  <circle cx="66" cy="35" r="1.8" fill="#1F2430"/>
-  <circle cx="64" cy="41" r="1.5" fill="#1F2430"/>
+  <!-- Head (3/4 right-facing profile, lifted 2px) -->
+  <ellipse cx="55" cy="32" rx="21.5" ry="18.5" fill="#FFC93C" stroke="#1F2430" stroke-width="2.2"/>
+
+  <!-- Forehead & back-cheek spots -->
+  <circle cx="51" cy="17.5" r="1.9" fill="#1F2430"/>
+  <circle cx="45" cy="20" r="1.6" fill="#1F2430"/>
+  <circle cx="58" cy="18.5" r="1.6" fill="#1F2430"/>
+  <circle cx="38" cy="32" r="1.8" fill="#1F2430"/>
+  <circle cx="41" cy="38" r="1.5" fill="#1F2430"/>
 
   <!-- Cream muzzle -->
-  <ellipse cx="48" cy="43" rx="11" ry="7.8" fill="#FFF3C4"/>
+  <ellipse cx="62" cy="39.5" rx="10.5" ry="7.4" fill="#FFF3C4"/>
 
-  <!-- Eyes -->
-  <ellipse cx="39.5" cy="33.5" rx="4.2" ry="4.8" fill="#1F2430"/>
-  <circle cx="40.8" cy="32" r="1.6" fill="#FFFFFF"/>
-  <circle cx="38.4" cy="35.2" r="0.8" fill="#FFFFFF"/>
+  <!-- Eyes (looking right) -->
+  <ellipse cx="52.5" cy="30.5" rx="3.9" ry="4.6" fill="#1F2430"/>
+  <circle cx="54" cy="29" r="1.5" fill="#FFFFFF"/>
+  <circle cx="51.6" cy="32" r="0.75" fill="#FFFFFF"/>
 
-  <ellipse cx="56.5" cy="33.5" rx="4.2" ry="4.8" fill="#1F2430"/>
-  <circle cx="57.8" cy="32" r="1.6" fill="#FFFFFF"/>
-  <circle cx="55.4" cy="35.2" r="0.8" fill="#FFFFFF"/>
+  <ellipse cx="67.5" cy="30.5" rx="3.6" ry="4.5" fill="#1F2430"/>
+  <circle cx="68.8" cy="29" r="1.4" fill="#FFFFFF"/>
+  <circle cx="66.6" cy="32" r="0.7" fill="#FFFFFF"/>
 
   <!-- Signature Cheetah Tear Stripes -->
-  <path d="M41.5 37.5 Q41 42 39.5 46" fill="none" stroke="#1F2430" stroke-width="2.3" stroke-linecap="round"/>
-  <path d="M54.5 37.5 Q55 42 56.5 46" fill="none" stroke="#1F2430" stroke-width="2.3" stroke-linecap="round"/>
+  <path d="M54.5 34.5 Q54 39 52.5 42.8" fill="none" stroke="#1F2430" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M66.2 34.5 Q67 39 68.3 42.6" fill="none" stroke="#1F2430" stroke-width="2.2" stroke-linecap="round"/>
 
-  <!-- Nose & big open happy smile -->
-  <path d="M44.5 40.2 Q48 38.5 51.5 40.2 Q48 44.2 44.5 40.2 Z" fill="#1F2430"/>
-  <path d="M42.5 45.2 Q48 51.5 53.5 45.2 Z" fill="#E86A7A" stroke="#1F2430" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Cute nose & cheerful open smile -->
+  <path d="M59.2 36.8 Q62.5 35.2 65.8 36.8 Q62.5 40.6 59.2 36.8 Z" fill="#1F2430"/>
+  <path d="M57.5 41.8 Q62.5 47.6 67.2 41.6 Q62.5 42.8 57.5 41.8 Z" fill="#D94848" stroke="#1F2430" stroke-width="1.6" stroke-linejoin="round"/>
 </svg>
