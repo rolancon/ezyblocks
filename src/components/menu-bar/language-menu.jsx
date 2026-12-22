@@ -3,6 +3,7 @@ import bindAll from 'lodash.bindall';
 import PropTypes from 'prop-types';
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
+import {rememberLang} from '../../lib/ezy-lang-pref';
 import {connect} from 'react-redux';
 import locales from 'scratch-l10n';
 
@@ -120,6 +121,7 @@ const mapStateToProps = state => ({
 const mapDispatchToProps = (dispatch, ownProps) => ({
     onChangeLanguage: locale => {
         dispatch(selectLocale(locale));
+        rememberLang(locale);
         ownProps.onRequestCloseSettings();
     },
     onRequestOpen: () => dispatch(openLanguageMenu())
