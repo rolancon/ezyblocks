@@ -2666,11 +2666,11 @@
             "orange",
             "yellow"
         ],
-        "assetId": "7badaa0fc450c563eaff7f17f736dbdf",
+        "assetId": "187860a4f6762a3ec50da427272c08cf",
         "bitmapResolution": 1,
         "dataFormat": "svg",
-        "md5ext": "7badaa0fc450c563eaff7f17f736dbdf.svg",
-        "rotationCenterX": 48,
+        "md5ext": "187860a4f6762a3ec50da427272c08cf.svg",
+        "rotationCenterX": 54,
         "rotationCenterY": 50
     },
     {
@@ -2684,12 +2684,28 @@
             "orange",
             "yellow"
         ],
-        "assetId": "8e0cef1b108107e345d15018711ae67f",
+        "assetId": "05e147acd936bfc1d69eba1fcb1e5d50",
         "bitmapResolution": 1,
         "dataFormat": "svg",
-        "md5ext": "8e0cef1b108107e345d15018711ae67f.svg",
-        "rotationCenterX": 48,
+        "md5ext": "05e147acd936bfc1d69eba1fcb1e5d50.svg",
+        "rotationCenterX": 54,
         "rotationCenterY": 50
+    },
+    {
+        "name": "Cheetah 2",
+        "tags": [
+            "animals",
+            "cheetah",
+            "cheezy",
+            "top-down",
+            "maze"
+        ],
+        "assetId": "3932f01aef900ae12f0d6b76de3e1821",
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "md5ext": "3932f01aef900ae12f0d6b76de3e1821.svg",
+        "rotationCenterX": 75,
+        "rotationCenterY": 45
     },
     {
         "name": "Chick-a",
@@ -4544,12 +4560,12 @@
             "flying",
             "superhero"
         ],
-        "assetId": "4b1bd27ec83b0d153b5334df2386a6bd",
+        "assetId": "066d92385e29c5e0c9bb1a5495bb7267",
         "bitmapResolution": 1,
         "dataFormat": "svg",
-        "md5ext": "4b1bd27ec83b0d153b5334df2386a6bd.svg",
-        "rotationCenterX": 60,
-        "rotationCenterY": 45
+        "md5ext": "066d92385e29c5e0c9bb1a5495bb7267.svg",
+        "rotationCenterX": 82,
+        "rotationCenterY": 46
     },
     {
         "name": "Flying Cheetah-b",
@@ -4561,12 +4577,12 @@
             "flying",
             "superhero"
         ],
-        "assetId": "33943b60f3eb0a0cd1d4cf47b98c8f04",
+        "assetId": "143c62916ac25b7180e9aeb653eea7be",
         "bitmapResolution": 1,
         "dataFormat": "svg",
-        "md5ext": "33943b60f3eb0a0cd1d4cf47b98c8f04.svg",
-        "rotationCenterX": 60,
-        "rotationCenterY": 45
+        "md5ext": "143c62916ac25b7180e9aeb653eea7be.svg",
+        "rotationCenterX": 82,
+        "rotationCenterY": 46
     },
     {
         "name": "Food Truck-a",

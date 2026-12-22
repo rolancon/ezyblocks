@@ -3387,22 +3387,57 @@
         "variables": {},
         "costumes": [
             {
-                "assetId": "7badaa0fc450c563eaff7f17f736dbdf",
+                "assetId": "187860a4f6762a3ec50da427272c08cf",
                 "name": "cheetah-a",
                 "bitmapResolution": 1,
-                "md5ext": "7badaa0fc450c563eaff7f17f736dbdf.svg",
+                "md5ext": "187860a4f6762a3ec50da427272c08cf.svg",
                 "dataFormat": "svg",
-                "rotationCenterX": 48,
+                "rotationCenterX": 54,
                 "rotationCenterY": 50
             },
             {
-                "assetId": "8e0cef1b108107e345d15018711ae67f",
+                "assetId": "05e147acd936bfc1d69eba1fcb1e5d50",
                 "name": "cheetah-b",
                 "bitmapResolution": 1,
-                "md5ext": "8e0cef1b108107e345d15018711ae67f.svg",
+                "md5ext": "05e147acd936bfc1d69eba1fcb1e5d50.svg",
                 "dataFormat": "svg",
-                "rotationCenterX": 48,
+                "rotationCenterX": 54,
                 "rotationCenterY": 50
+            }
+        ],
+        "sounds": [
+            {
+                "assetId": "83c36d806dc92327b9e7049a565c6bff",
+                "name": "Meow",
+                "dataFormat": "wav",
+                "format": "",
+                "rate": 44100,
+                "sampleCount": 37376,
+                "md5ext": "83c36d806dc92327b9e7049a565c6bff.wav"
+            }
+        ],
+        "blocks": {}
+    },
+    {
+        "name": "Cheetah 2",
+        "tags": [
+            "animals",
+            "cheetah",
+            "cheezy",
+            "top-down",
+            "maze"
+        ],
+        "isStage": false,
+        "variables": {},
+        "costumes": [
+            {
+                "assetId": "3932f01aef900ae12f0d6b76de3e1821",
+                "name": "cheetah2",
+                "bitmapResolution": 1,
+                "md5ext": "3932f01aef900ae12f0d6b76de3e1821.svg",
+                "dataFormat": "svg",
+                "rotationCenterX": 75,
+                "rotationCenterY": 45
             }
         ],
         "sounds": [
@@ -5956,22 +5991,22 @@
         "variables": {},
         "costumes": [
             {
-                "assetId": "4b1bd27ec83b0d153b5334df2386a6bd",
+                "assetId": "066d92385e29c5e0c9bb1a5495bb7267",
                 "name": "flying cheetah-a",
                 "bitmapResolution": 1,
-                "md5ext": "4b1bd27ec83b0d153b5334df2386a6bd.svg",
+                "md5ext": "066d92385e29c5e0c9bb1a5495bb7267.svg",
                 "dataFormat": "svg",
-                "rotationCenterX": 60,
-                "rotationCenterY": 45
+                "rotationCenterX": 82,
+                "rotationCenterY": 46
             },
             {
-                "assetId": "33943b60f3eb0a0cd1d4cf47b98c8f04",
+                "assetId": "143c62916ac25b7180e9aeb653eea7be",
                 "name": "flying cheetah-b",
                 "bitmapResolution": 1,
-                "md5ext": "33943b60f3eb0a0cd1d4cf47b98c8f04.svg",
+                "md5ext": "143c62916ac25b7180e9aeb653eea7be.svg",
                 "dataFormat": "svg",
-                "rotationCenterX": 60,
-                "rotationCenterY": 45
+                "rotationCenterX": 82,
+                "rotationCenterY": 46
             }
         ],
         "sounds": [
