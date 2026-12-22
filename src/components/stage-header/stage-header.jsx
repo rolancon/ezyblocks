@@ -73,7 +73,7 @@ const StageHeaderComponent = function (props) {
                     target="_blank"
                 >
                     <img
-                        alt="Scratch"
+                        alt="EzyBlocks"
                         src={scratchLogo}
                     />
                 </a>

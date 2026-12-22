@@ -22,9 +22,8 @@ const CrashMessage = props => (
             </h2>
             <p>
                 <FormattedMessage
-                    defaultMessage={'We are so sorry, but it looks like Scratch has crashed. This bug has been' +
-                        ' automatically reported to the Scratch Team. Please refresh your page to try' +
-                        ' again.'}
+                    defaultMessage={'We are so sorry, but it looks like EzyBlocks has crashed. Please refresh' +
+                        ' your page to try again. If it keeps happening, let EzyCode know.'}
                     description="Message to inform the user that page has crashed."
                     id="gui.crashMessage.description"
                 />
