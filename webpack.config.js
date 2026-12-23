@@ -192,6 +192,10 @@ if (process.env.EZYBLOCKS_BUILD === '1') {
                 {
                     from: 'static/img/flags/la.svg',
                     to: 'img/flags/la.svg'
+                },
+                {
+                    from: 'ezyblocks/.htaccess',
+                    to: '.htaccess'
                 }
             ]
         }));

@@ -1,0 +1,22 @@
+# EzyBlocks Beginner: ensure returning visitors always get updates on reload.
+# Note: Apache inherits this into /blocks/plus/ and /blocks/arcade/, which have their own .htaccess files.
+<IfModule mod_headers.c>
+    # Entry HTML, JSON configs/manifests, and service workers: always revalidate
+    <FilesMatch "\.(html|htm|json)$">
+        Header set Cache-Control "no-cache, must-revalidate"
+    </FilesMatch>
+
+    <FilesMatch "^(sw|serviceworker|simulatorserviceworker|snap_sw)\.js$">
+        Header set Cache-Control "no-cache, must-revalidate"
+    </FilesMatch>
+
+    # JS and CSS: long-cache only when versioned with ?v= or ?version=; otherwise revalidate
+    <FilesMatch "\.(js|css)$">
+        <If "%{QUERY_STRING} =~ /(^|&)(v|version)=/">
+            Header set Cache-Control "public, max-age=31536000, immutable"
+        </If>
+        <Else>
+            Header set Cache-Control "no-cache, must-revalidate"
+        </Else>
+    </FilesMatch>
+</IfModule>
