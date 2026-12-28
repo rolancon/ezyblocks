@@ -182,7 +182,7 @@
   "SENSING_DISTANCETO": "distantia ad %1",
   "SENSING_DISTANCETO_POINTER": "indicem muris",
   "SENSING_ASKANDWAIT": "roga %1 et exspecta",
-  "SENSING_ASK_TEXT": "Quod est nomen tuum?",
+  "SENSING_ASK_TEXT": "Quid est nomen tuum?",
   "SENSING_ANSWER": "responsum",
   "SENSING_KEYPRESSED": "clavis %1 pressa?",
   "SENSING_MOUSEDOWN": "mus pressus?",
