@@ -27,11 +27,25 @@ All changes are applied in this source tree and documented in [`ezyblocks/`](ezy
 Requires Node.js (see `.nvmrc`).
 
 ```sh
-npm install
+npm ci --legacy-peer-deps
 npm run build
 ```
 
-The static editor is written to `build/`.
+The static editor is written to `build/`. To build the smaller editor as deployed under `/blocks/`:
+
+```sh
+CI=true NODE_ENV=production EZYBLOCKS_BUILD=1 npm run build
+```
+
+This writes the editor to `ezy-out/`.
+
+Installation automatically patches five dependency files through the `postinstall` script
+(`ezyblocks/apply-dependency-patches.cjs`). It copies the committed files from
+`ezyblocks/dependency-patches/`: the English, Latin and Dutch translations, the Latin locale
+registration, and the relative path for the storage worker. The script is idempotent and also
+runs before building or starting the editor. After installing with `--ignore-scripts`, run
+`node ezyblocks/apply-dependency-patches.cjs` manually.
+
 
 ## Contact
 

@@ -9,26 +9,9 @@ import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-L10N_LA = Path(__file__).resolve().parent / "l10n" / "la"
 ASSETS = Path(__file__).resolve().parent / "assets"
 WORDMARK = Path(__file__).resolve().parent / "assets" / "wordmark-wit.svg"
 FAVICON = Path(__file__).resolve().parent / "assets" / "fav-h.svg"
-
-MODE_LABELS = {
-    "en": "EzyBlocks Beginner",
-    "la": "EzyBlocks Tiro",
-    "nl": "EzyBlocks Beginner",
-    "fr": "EzyBlocks Débutant",
-    "de": "EzyBlocks Anfänger",
-    "es": "EzyBlocks Principiante",
-    "es-419": "EzyBlocks Principiante",
-    "it": "EzyBlocks Principiante",
-    "ca": "EzyBlocks Principiant",
-    "eo": "EzyBlocks Komencanto",
-    "fil": "EzyBlocks Baguhan",
-    "af": "EzyBlocks Beginner",
-    "fy": "EzyBlocks Begjinner",
-}
 
 def replace_scratch_brand(text: str) -> str:
     if not isinstance(text, str) or "Scratch" not in text:
@@ -123,48 +106,9 @@ if inject_marker not in blocks_js:
     )
     blocks_js_path.write_text(blocks_js)
 
-sup_path = ROOT / "node_modules/scratch-l10n/src/supported-locales.mjs"
-sup_txt = sup_path.read_text()
-if "la: { name: 'Latina' }" not in sup_txt:
-    sup_txt = sup_txt.replace(
-        "  lv: { name: 'Latviešu' },",
-        "  la: { name: 'Latina' },\n  lv: { name: 'Latviešu' },",
-        1,
-    )
-if "locale: 'la'" not in sup_txt:
-    sup_txt = sup_txt.replace(
-        "const customLocales = {",
-        "const customLocales = {\n  la: {\n    locale: 'la',\n    parentLocale: 'it',\n  },",
-        1,
-    )
-sup_path.write_text(sup_txt)
-
-editor_msgs_path = ROOT / "node_modules/scratch-l10n/locales/editor-msgs.js"
-raw_em = editor_msgs_path.read_text()
-m = re.search(r"export\s+default\s*(\{.*\})\s*;?\s*$", raw_em, re.S)
-assert m, "Could not parse editor-msgs.js"
-editor_msgs = json.loads(m.group(1))
-
-la_interface = json.loads((L10N_LA / "interface.json").read_text())
-la_extensions = json.loads((L10N_LA / "extensions.json").read_text())
-la_paint = json.loads((L10N_LA / "paint-editor.json").read_text())
-la_combined = {}
-la_combined.update(la_interface)
-la_combined.update(la_extensions)
-la_combined.update(la_paint)
-editor_msgs["la"] = la_combined
-
-for loc, msgs in editor_msgs.items():
-    for k, v in list(msgs.items()):
-        msgs[k] = replace_scratch_brand(v)
-    msgs["ezyblocks.mode.beginner"] = MODE_LABELS.get(loc, "EzyBlocks Beginner")
-
-editor_msgs_path.write_text(
-    "// GENERATED FILE (patched for EzyCode Blocks):\nexport default "
-    + json.dumps(editor_msgs, ensure_ascii=False, indent=2)
-    + ";\n"
-)
-print(f"[2/6] Latin l10n wired ({len(la_blocks_patched)} blocks, {len(editor_msgs['la'])} editor msgs, {len(editor_msgs)} locales)")
+import subprocess
+subprocess.run(["node", str(ROOT / "ezyblocks/apply-dependency-patches.cjs")], cwd=ROOT, check=True)
+print(f"[2/6] Latin l10n wired ({len(la_blocks_patched)} blocks; English, Latin and Dutch)")
 
 # 3. detect-locale.js (EN default + ?lang= / ?locale= override)
 detect_path = ROOT / "src/lib/detect-locale.js"
@@ -474,14 +418,7 @@ if "EZYBLOCKS_BUILD" not in wp:
         wp_path.write_text(wp)
 print("[6/6] webpack.config.js patched for lean EZYBLOCKS_BUILD=1 output")
 
-# 7. Fix scratch-storage hardcoded publicPath "/" -> "./" so fetch-worker loads under /blocks/
-ss_path = ROOT / "node_modules/scratch-storage/dist/web/scratch-storage.js"
-if ss_path.exists():
-    ss = ss_path.read_text()
-    ss_new = ss.replace('__webpack_require__.p = "/";', '__webpack_require__.p = "./";')
-    if ss_new != ss:
-        ss_path.write_text(ss_new)
-        print("[7/7] scratch-storage publicPath patched ('/' -> './') for /blocks/ subpath hosting")
+# 7. The scratch-storage publicPath is fixed by the committed dependency patches.
 
 # 8. Language menu: only English, Dutch + Latina, plain labels (no flag icon). Overrides step 4's flag patch.
 import subprocess
@@ -498,13 +435,6 @@ lm_path.write_text(lm_jsx)
 print("[8/8] Language menu limited to English, Dutch + Latina (no flag)")
 
 # 9. Latin polish: "Color Mode" label + localized About menu item & modal
-em_path = ROOT / "node_modules/scratch-l10n/locales/editor-msgs.js"
-em_raw = em_path.read_text()
-mm = re.search(r"export\s+default\s*(\{.*\})\s*;?\s*$", em_raw, re.S)
-em = json.loads(mm.group(1))
-em["la"]["gui.menuBar.colorMode"] = "Modus colorum"
-em_path.write_text("// GENERATED FILE (patched for EzyCode Blocks):\nexport default " + json.dumps(em, ensure_ascii=False, indent=2) + ";\n")
-
 mbp = ROOT / "src/components/menu-bar/menu-bar.jsx"
 mb = mbp.read_text()
 if "window.__ezyLocale" not in mb:
@@ -545,3 +475,7 @@ rg = rg.replace("        title: 'About EzyCode Blocks & License',", "        get
 assert "T.license" in rg and "T.ok" in rg and "aboutTxt().menu" in rg and "T.body" in rg and "T.source" in rg, "about patch failed"
 rgp.write_text(rg)
 print("[9/9] Latin polish: Modus colorum + Latin About menu/modal")
+
+# 10. Apply the committed dependency files: only English, Latin and Dutch remain.
+subprocess.run(["node", str(ROOT / "ezyblocks/apply-dependency-patches.cjs")], cwd=ROOT, check=True)
+print("[10/10] Committed dependency files applied")

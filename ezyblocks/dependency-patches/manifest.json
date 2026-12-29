@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "path": "cat-blocks/msg/scratch_msgs.js",
+      "source": "cat-blocks-scratch_msgs.js",
+      "package": "cat-blocks",
+      "version": "0.1.0-prerelease.20220318143026",
+      "license": "Apache-2.0",
+      "original": "8580a6fe5104badbc6a3e178eaed87c2498056b7fc0125e1287e82d60fb96bac",
+      "patched": "9b4ba384362e5731a004eac7258dea7235c5605ad0495ca32a7eee56bf518370"
+    },
+    {
+      "path": "scratch-blocks/msg/scratch_msgs.js",
+      "source": "scratch-blocks-scratch_msgs.js",
+      "package": "scratch-blocks",
+      "version": "1.3.0",
+      "license": "Apache-2.0",
+      "original": "60bbc9b265b9b5b8002759e8ca4270d973ecb7d91a817fa00dc138b37e91a299",
+      "patched": "607c988198f923fa54c7b0da116d99f3808a933022d6554aeea5d17a4086ec8a"
+    },
+    {
+      "path": "scratch-l10n/locales/editor-msgs.js",
+      "source": "scratch-l10n-editor-msgs.js",
+      "package": "scratch-l10n",
+      "version": "5.0.309",
+      "license": "AGPL-3.0-only",
+      "original": "dd04601c19792e5f11834e7f391533cb610a03a6759426a1c04c2860ef913136",
+      "patched": "3d75336ee5adda6f1e6930f1ce9437f141afa73526e3800db064bfc5533ad490"
+    },
+    {
+      "path": "scratch-l10n/src/supported-locales.mjs",
+      "source": "scratch-l10n-supported-locales.mjs",
+      "package": "scratch-l10n",
+      "version": "5.0.309",
+      "license": "AGPL-3.0-only",
+      "original": "77ea17700bceb743dfa5b7ada32caff8d73793d19b859214aabfb7eff9bfad95",
+      "patched": "c37dbfefb866f3a5ce2bc8c07cc4394f254267c5f92f1fa927f67cda4077fda5"
+    },
+    {
+      "path": "scratch-storage/dist/web/scratch-storage.js",
+      "source": "scratch-storage.js",
+      "package": "scratch-storage",
+      "version": "4.1.27",
+      "license": "AGPL-3.0-only",
+      "original": "502cc225332ed5127b7aa539bf473faf20f6bedd7e552d2b230980bfb44c5607",
+      "patched": "5be1a948ebc7105ad00807d9342b50fb29e77b9ca9931e5fa6c043c6bab0a20e"
+    }
+  ]
+}
