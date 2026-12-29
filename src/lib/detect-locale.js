@@ -8,7 +8,11 @@
 import queryString from 'query-string';
 import {getSavedLang, reflectLangInUrl, saveLang} from './ezy-lang-pref';
 
+// EzyBlocks Beginner offers exactly three languages: English, Latin and Dutch.
+const EZY_LOCALES = ['en', 'la', 'nl'];
+
 const detectLocale = supportedLocales => {
+    supportedLocales = supportedLocales.filter(l => EZY_LOCALES.includes(l));
     const locale = 'en';
 
     const queryParams = queryString.parse(location.search);

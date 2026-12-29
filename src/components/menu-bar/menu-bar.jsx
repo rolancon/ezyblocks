@@ -445,17 +445,30 @@ class MenuBar extends React.Component {
                             <div
                                 id="logo_img"
                                 className={styles.ezyblocksBrand}
-                                onClick={this.props.onClickLogo}
-                                role="button"
-                                tabIndex={0}
                             >
+                                {/* The EzyCode logo links to ezycode.tech; the yellow pill reloads this editor in the current language. */}
                                 <img
                                     alt="EzyCode Blocks"
                                     className={styles.ezyblocksWordmark}
                                     draggable={false}
                                     src={this.props.logo}
+                                    onClick={this.props.onClickLogo}
+                                    role="button"
+                                    tabIndex={0}
                                 />
-                                <span className={styles.ezyblocksModeBadge} data-testid="ezyblocks-mode-badge">
+                                <span
+                                    className={styles.ezyblocksModeBadge}
+                                    data-testid="ezyblocks-mode-badge"
+                                    role="button"
+                                    tabIndex={0}
+                                    onClick={() => window.location.reload()}
+                                    onKeyDown={e => {
+                                        if (e.key === 'Enter' || e.key === ' ') {
+                                            e.preventDefault();
+                                            window.location.reload();
+                                        }
+                                    }}
+                                >
                                     <FormattedMessage
                                         defaultMessage="EzyBlocks Beginner"
                                         description="Localized EzyBlocks Beginner mode label"

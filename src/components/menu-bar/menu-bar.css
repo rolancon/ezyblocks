@@ -243,12 +243,13 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    cursor: pointer;
+    cursor: default;
     text-decoration: none;
     padding: 0 4px;
 }
 
 .ezyblocks-wordmark {
+    cursor: pointer;
     height: 1.85rem;
     width: auto;
     display: block;
@@ -276,4 +277,10 @@
     border-radius: 2px;
     vertical-align: middle;
     box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18);
+}
+
+/* The yellow pill reloads the editor: the whole pill area is clickable. */
+.ezyblocks-mode-badge {
+    cursor: pointer;
+    user-select: none;
 }

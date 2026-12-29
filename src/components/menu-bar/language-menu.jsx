@@ -76,7 +76,7 @@ class LanguageMenu extends React.PureComponent {
                 >
                     {
                         Object.keys(locales)
-                            .filter(locale => ['en', 'la'].includes(locale))
+                            .filter(locale => ['en', 'nl', 'la'].includes(locale))
                             .map(locale => (
                                 <MenuItem
                                     key={locale}

@@ -28,9 +28,17 @@ const ABOUT_TXT = {
         license: 'EzyCode Blocks (EzyBlocks Tiro) in Scratch GUI (AGPL-3.0) fundatur. Est inceptum sui iuris ab EzyCode factum nec cum Scratch Foundation aut MIT coniunctum.',
         source: 'Codex fontis (AGPL-3.0): <a href="https://github.com/rolancon/ezyblocks" target="_blank" rel="noopener noreferrer" style="color:#2563EB;font-weight:700;">github.com/rolancon/ezyblocks</a>',
         ok: 'Bene'
+    },
+    nl: {
+        menu: 'Over EzyCode Blocks en licentie',
+        title: 'EzyCode Blocks — EzyCode',
+        body: 'Onafhankelijke editor voor programmeren met blokken, aangeboden door <strong>EzyCode</strong> (<a href="https://ezycode.tech" target="_blank" rel="noopener" style="color:#2563EB;">ezycode.tech</a>), met volledige ondersteuning voor Latijn (<em>Latina</em>) en Cheezy de cheeta.',
+        license: 'Gebaseerd op Scratch GUI (AGPL-3.0). EzyCode Blocks is een onafhankelijk project van EzyCode en is niet verbonden aan Scratch of MIT.',
+        source: 'Broncode (AGPL-3.0): <a href="https://github.com/rolancon/ezyblocks" target="_blank" rel="noopener noreferrer" style="color:#2563EB;font-weight:700;">github.com/rolancon/ezyblocks</a>',
+        ok: 'OK'
     }
 };
-const aboutTxt = () => (isLa() ? ABOUT_TXT.la : ABOUT_TXT.en);
+const aboutTxt = () => ABOUT_TXT[typeof window !== 'undefined' ? window.__ezyLocale : 'en'] || ABOUT_TXT.en;
 
 const showAboutModal = () => {
     const T = aboutTxt();

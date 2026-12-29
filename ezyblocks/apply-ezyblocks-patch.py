@@ -483,19 +483,19 @@ if ss_path.exists():
         ss_path.write_text(ss_new)
         print("[7/7] scratch-storage publicPath patched ('/' -> './') for /blocks/ subpath hosting")
 
-# 8. Language menu: only English + Latina, plain labels (no flag icon). Overrides step 4's flag patch.
+# 8. Language menu: only English, Dutch + Latina, plain labels (no flag icon). Overrides step 4's flag patch.
 import subprocess
 subprocess.run(["git", "checkout", "--", "src/components/menu-bar/language-menu.jsx"], cwd=ROOT, check=True)
 lm_path = ROOT / "src/components/menu-bar/language-menu.jsx"
 lm_jsx = lm_path.read_text()
 lm_jsx = lm_jsx.replace(
     "Object.keys(locales)\n",
-    "Object.keys(locales)\n                            .filter(locale => ['en', 'la'].includes(locale))\n",
+    "Object.keys(locales)\n                            .filter(locale => ['en', 'nl', 'la'].includes(locale))\n",
     1,
 )
-assert "['en', 'la']" in lm_jsx, "language menu filter not applied"
+assert "['en', 'nl', 'la']" in lm_jsx, "language menu filter not applied"
 lm_path.write_text(lm_jsx)
-print("[8/8] Language menu limited to English + Latina (no flag)")
+print("[8/8] Language menu limited to English, Dutch + Latina (no flag)")
 
 # 9. Latin polish: "Color Mode" label + localized About menu item & modal
 em_path = ROOT / "node_modules/scratch-l10n/locales/editor-msgs.js"

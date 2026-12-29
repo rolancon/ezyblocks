@@ -16,7 +16,7 @@ EzyBlocks and EzyCode are independent projects by EzyCode (<https://ezycode.tech
 
 All changes are applied in this source tree and documented in [`ezyblocks/`](ezyblocks/):
 
-- **Languages:** English plus a full Latin (`la`) translation of the UI, blocks, extensions and paint editor (`ezyblocks/l10n/la/`), with a language menu.
+- **Languages:** English, Dutch (`nl`, official Scratch translation) and a full Latin (`la`) translation of the UI, blocks, extensions and paint editor (`ezyblocks/l10n/la/`). The language menu offers only these three.
 - **Mascot:** original mascot **Cheezy** the cheetah replaces Scratch Cat (`ezyblocks/assets/`).
 - **Branding:** EzyBlocks / EzyCode branding and an About modal.
 - **Color Mode:** color mode menu (Latin: *Modus colorum*).
