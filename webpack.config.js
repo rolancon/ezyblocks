@@ -4,6 +4,7 @@ const webpack = require('webpack');
 // Plugins
 const CopyWebpackPlugin = require('copy-webpack-plugin');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
+const StorageWorkerPlugin = require('./ezyblocks/storage-worker-plugin.cjs');
 
 const ScratchWebpackConfigBuilder = require('scratch-webpack-configuration');
 
@@ -198,7 +199,8 @@ if (process.env.EZYBLOCKS_BUILD === '1') {
                     to: '.htaccess'
                 }
             ]
-        }));
+        }))
+        .addPlugin(new StorageWorkerPlugin());
     module.exports = ezyConfig.get();
 } else {
     const buildDist = process.env.NODE_ENV === 'production' || process.env.BUILD_MODE === 'dist';

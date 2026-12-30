@@ -405,17 +405,25 @@ if "EZYBLOCKS_BUILD" not in wp:
                     to: 'img/flags/la.svg'
                 },
                 {
-                    from: 'node_modules/scratch-storage/dist/web/chunks',
-                    to: 'chunks',
-                    noErrorOnMissing: true
+                    from: 'ezyblocks/.htaccess',
+                    to: '.htaccess'
                 }
             ]
-        }));
+        }))
+        .addPlugin(new StorageWorkerPlugin());
     module.exports = ezyConfig.get();
 } else {
 """
         wp = wp.replace(marker, lean_tail + "    " + marker, 1) + "\n}\n"
         wp_path.write_text(wp)
+wp = wp_path.read_text()
+if "storage-worker-plugin.cjs" not in wp:
+    wp = wp.replace(
+        "const HtmlWebpackPlugin = require('html-webpack-plugin');",
+        "const HtmlWebpackPlugin = require('html-webpack-plugin');\nconst StorageWorkerPlugin = require('./ezyblocks/storage-worker-plugin.cjs');",
+        1
+    )
+    wp_path.write_text(wp)
 print("[6/6] webpack.config.js patched for lean EZYBLOCKS_BUILD=1 output")
 
 # 7. The scratch-storage publicPath is fixed by the committed dependency patches.
