@@ -47,6 +47,11 @@ runs before building or starting the editor. After installing with `--ignore-scr
 `node ezyblocks/apply-dependency-patches.cjs` manually.
 
 
+## Contributors
+
+- [rolancon](https://github.com/rolancon)
+- Grok Bot
+
 ## Contact
 
 contact@ezycode.tech
